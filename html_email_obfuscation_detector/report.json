@@ -1,0 +1,12 @@
+[
+    {
+        "element": "<div style=\"display:none;\">This is hidden text</div>",
+        "reason": "CSS hiding (display/visibility)",
+        "severity": "High"
+    },
+    {
+        "element": "<img height=\"1\" src=\"tracker.jpg\" width=\"1\"/>",
+        "reason": "Possible tracking pixel",
+        "severity": "Medium"
+    }
+]
